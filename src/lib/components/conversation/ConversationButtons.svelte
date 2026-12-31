@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { appState } from '$lib/stores/appState.svelte';
-	import { panelState, setHover, clearHover, lockHover, unlock } from '$lib/stores/conversationPanel.svelte';
+	import { appState } from '#lib/stores/appState.svelte.ts';
+	import { panelState, setHover, clearHover, lockHover, unlock } from '#lib/stores/conversationPanel.svelte.ts';
 
 	interface ButtonGroup {
 		startIndex: number;

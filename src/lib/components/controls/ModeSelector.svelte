@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { appState, setMode, type Mode } from '$lib/stores/appState.svelte';
+	import { appState, setMode, type Mode } from '#lib/stores/appState.svelte.ts';
 
 	const modes: { id: Mode; label: string }[] = [
 		{ id: 'movement', label: 'Movement' },

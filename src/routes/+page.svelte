@@ -1,17 +1,17 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { appState, setupBridge, syncState, setWelcome, setAnimate } from '$lib/stores/appState.svelte';
-	import WelcomeOverlay from '$lib/components/welcome/WelcomeOverlay.svelte';
-	import HeaderOverlay from '$lib/components/controls/HeaderOverlay.svelte';
-	import ModeSelector from '$lib/components/controls/ModeSelector.svelte';
-	import AnimationToggle from '$lib/components/controls/AnimationToggle.svelte';
-	import AboutButton from '$lib/components/controls/AboutButton.svelte';
-	import ViewToggle from '$lib/components/controls/ViewToggle.svelte';
-	import ResetControls from '$lib/components/controls/ResetControls.svelte';
-	import ZoomButtons from '$lib/components/controls/ZoomButtons.svelte';
-	import ConversationButtons from '$lib/components/conversation/ConversationButtons.svelte';
-	import TranscriptPanel from '$lib/components/conversation/TranscriptPanel.svelte';
-	import { panelState, setPanelVisible } from '$lib/stores/conversationPanel.svelte';
+	import { appState, setupBridge, syncState, setWelcome, setAnimate } from '#lib/stores/appState.svelte.ts';
+	import WelcomeOverlay from '#lib/components/welcome/WelcomeOverlay.svelte';
+	import HeaderOverlay from '#lib/components/controls/HeaderOverlay.svelte';
+	import ModeSelector from '#lib/components/controls/ModeSelector.svelte';
+	import AnimationToggle from '#lib/components/controls/AnimationToggle.svelte';
+	import AboutButton from '#lib/components/controls/AboutButton.svelte';
+	import ViewToggle from '#lib/components/controls/ViewToggle.svelte';
+	import ResetControls from '#lib/components/controls/ResetControls.svelte';
+	import ZoomButtons from '#lib/components/controls/ZoomButtons.svelte';
+	import ConversationButtons from '#lib/components/conversation/ConversationButtons.svelte';
+	import TranscriptPanel from '#lib/components/conversation/TranscriptPanel.svelte';
+	import { panelState, setPanelVisible } from '#lib/stores/conversationPanel.svelte.ts';
 
 	let ready = $state(false);
 	let navbarHeight = $state(0);

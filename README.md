@@ -20,7 +20,7 @@ An interactive data visualization exploring how families move through, talk in, 
 
 ## Running Locally
 
-Requires [Node.js](https://nodejs.org/) (v18+) and [Yarn](https://yarnpkg.com/).
+Requires [Node.js](https://nodejs.org/) (v22.17+) and [Yarn](https://yarnpkg.com/).
 
 ```bash
 yarn install

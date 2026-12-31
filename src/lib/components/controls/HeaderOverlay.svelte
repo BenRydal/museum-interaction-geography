@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { appState, setSpace } from '$lib/stores/appState.svelte';
+	import { appState, setSpace } from '#lib/stores/appState.svelte.ts';
 	import IndividualToggles from './IndividualToggles.svelte';
 
 	let { navbarHeight = 0 }: { navbarHeight?: number } = $props();

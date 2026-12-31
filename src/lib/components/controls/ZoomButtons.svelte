@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { appState, zoomInto } from '$lib/stores/appState.svelte';
+	import { appState, zoomInto } from '#lib/stores/appState.svelte.ts';
 
 	// Row top edges aligned with visible horizontal grid lines in pre-rendered images
 	const rowTops = [8, 35.5, 66.5, 100];

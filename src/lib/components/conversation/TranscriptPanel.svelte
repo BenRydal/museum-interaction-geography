@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { panelState, setPanelPosition, setPanelVisible, unlock } from '$lib/stores/conversationPanel.svelte';
+	import { panelState, setPanelPosition, setPanelVisible, unlock } from '#lib/stores/conversationPanel.svelte.ts';
 
 	let audioEl: HTMLAudioElement | undefined = $state();
 	let playing = $state(false);
