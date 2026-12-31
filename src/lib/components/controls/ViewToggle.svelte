@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { appState, setView } from '$lib/stores/appState.svelte';
+	import { appState, setView } from '#lib/stores/appState.svelte.ts';
 </script>
 
 <button

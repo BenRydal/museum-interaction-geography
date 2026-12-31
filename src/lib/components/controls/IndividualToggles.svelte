@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { appState, toggleIndividual, setFamily } from '$lib/stores/appState.svelte';
+	import { appState, toggleIndividual, setFamily } from '#lib/stores/appState.svelte.ts';
 
 	let { navbarHeight = 0 }: { navbarHeight?: number } = $props();
 

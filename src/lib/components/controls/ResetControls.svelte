@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { resetAll } from '$lib/stores/appState.svelte';
+	import { resetAll } from '#lib/stores/appState.svelte.ts';
 </script>
 
 <button

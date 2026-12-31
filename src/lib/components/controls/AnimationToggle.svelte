@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { appState, setAnimate } from '$lib/stores/appState.svelte';
+	import { appState, setAnimate } from '#lib/stores/appState.svelte.ts';
 </script>
 
 <button
